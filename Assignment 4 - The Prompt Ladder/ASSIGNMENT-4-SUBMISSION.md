@@ -15,7 +15,7 @@
 - For each version I wrote 4 notes: what changed in the prompt, what actually improved in the output, what still failed, and what I would try next.
 - I picked the next layer based on the current output's biggest weakness (not a pre-planned checklist).
 
-**The 6 runs (baseline + 5):** V0 Baseline → V1 +Clearer goal → V2 +Real context → V3 +Defined audience → V4 +Constraints/voice → V5 +Output format & quality criteria.
+**The 6 runs (baseline + 5):** V0 Baseline → V1 +Clearer goal → V2 +Real context → V3 +Defined audience → V4 +Constraints/voice → V5 +Specified output format.
 
 ---
 
