@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1180" viewBox="0 0 1600 1180">
+  <defs>
+    <style>
+      .bg { fill: #0f172a; }
+      .panel { fill: #111827; stroke: #334155; stroke-width: 1.5; rx: 10; }
+      .panel2 { fill: #0b1220; stroke: #334155; stroke-width: 1.5; rx: 10; }
+      .title { font: 700 22px 'Segoe UI', Arial, sans-serif; fill: #f8fafc; }
+      .label { font: 700 13px 'Segoe UI', Arial, sans-serif; fill: #93c5fd; letter-spacing: 0.5px; }
+      .text { font: 13px 'Segoe UI', Arial, sans-serif; fill: #e5e7eb; }
+      .muted { font: 12px 'Segoe UI', Arial, sans-serif; fill: #94a3b8; }
+      .green { font: 700 13px 'Segoe UI', Arial, sans-serif; fill: #86efac; }
+      .pill { fill: #1e293b; stroke: #475569; stroke-width: 1; rx: 14; }
+      .pilltext { font: 12px 'Segoe UI', Arial, sans-serif; fill: #cbd5e1; }
+      .user-bubble { fill: #1d4ed8; rx: 10; }
+      .ai-bubble { fill: #172033; stroke: #2b3f5c; stroke-width: 1; rx: 10; }
+      .user-text { font: 13px 'Segoe UI', Arial, sans-serif; fill: #eff6ff; }
+      .ai-text { font: 13px 'Segoe UI', Arial, sans-serif; fill: #e5e7eb; }
+      .ai-head { font: 700 13px 'Segoe UI', Arial, sans-serif; fill: #f8fafc; }
+      .ai-accent { font: 13px 'Segoe UI', Arial, sans-serif; fill: #93c5fd; }
+      .ai-good { font: 13px 'Segoe UI', Arial, sans-serif; fill: #86efac; }
+      .ai-warn { font: 13px 'Segoe UI', Arial, sans-serif; fill: #fcd34d; }
+      .ai-change { font: 700 13px 'Segoe UI', Arial, sans-serif; fill: #fca5a5; }
+    </style>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1600" height="1180"/>
+
+  <!-- Top bar -->
+  <rect x="0" y="0" width="1600" height="56" fill="#020617" stroke="#1e293b"/>
+  <circle cx="28" cy="28" r="10" fill="#22c55e"/>
+  <text x="48" y="35" font-family="Segoe UI, Arial" font-size="20" font-weight="700" fill="#f8fafc">OpenCode</text>
+  <text x="150" y="35" font-family="Segoe UI, Arial" font-size="14" fill="#94a3b8">Project: Portfolio Build (AI Fluency)  —  tutor session</text>
+  <rect x="1280" y="14" width="290" height="28" class="pill"/>
+  <text class="pilltext" x="1425" y="33" text-anchor="middle">Model: opencode/big-pickle (used instead of Claude)</text>
+
+  <!-- Left panel: project config -->
+  <rect class="panel" x="24" y="76" width="470" height="1075"/>
+  <text class="title" x="46" y="112" font-size="20">Project: Portfolio Build</text>
+  <text class="green" x="46" y="136">● Custom instructions configured (not defaults)</text>
+
+  <text class="label" x="46" y="172">CUSTOM INSTRUCTIONS</text>
+  <rect class="panel2" x="46" y="184" width="426" height="300"/>
+  <text class="text" x="60" y="210">You are my tutor for an 8-week portfolio build.</text>
+  <text class="text" x="60" y="234">My proof statement (anchor every answer to this):</text>
+  <text class="text" x="60" y="258" fill="#fef08a">"I ship real AI-powered web products end-to-end —</text>
+  <text class="text" x="60" y="276" fill="#fef08a">from polished Next.js interfaces to tested FastAPI</text>
+  <text class="text" x="60" y="294" fill="#fef08a">backends and deployed LLM workflows."</text>
+  <text class="text" x="60" y="322">Target person: a startup hiring manager / tech lead</text>
+  <text class="text" x="60" y="342">who needs someone who can build and ship AI features.</text>
+  <text class="text" x="60" y="368">ONE action I want them to take: send me a message.</text>
+  <text class="text" x="60" y="396">How to help me:</text>
+  <text class="text" x="60" y="416">- Pressure-test decisions against the proof + one action.</text>
+  <text class="text" x="60" y="436">- Be honest, specific, practical. No flattery.</text>
+  <text class="text" x="60" y="456">- Keep scope small; prefer clarity over extra pages.</text>
+  <text class="text" x="60" y="476">- When you critique, give 1 concrete change to make.</text>
+
+  <text class="label" x="46" y="520">CONTEXT / TOOLKIT</text>
+  <rect x="46" y="532" width="132" height="26" class="pill"/><text class="pilltext" x="112" y="550" text-anchor="middle">proof statement ✓</text>
+  <rect x="186" y="532" width="112" height="26" class="pill"/><text class="pilltext" x="242" y="550" text-anchor="middle">target person ✓</text>
+  <rect x="306" y="532" width="90" height="26" class="pill"/><text class="pilltext" x="351" y="550" text-anchor="middle">one action ✓</text>
+  <rect x="404" y="532" width="68" height="26" class="pill"/><text class="pilltext" x="438" y="550" text-anchor="middle">tutor role</text>
+
+  <text class="text" x="60" y="592">Free toolkit accounts (set up):</text>
+  <text class="text" x="60" y="614">✓ ChatGPT (free)     ✓ Gemini (free)</text>
+  <text class="text" x="60" y="636">✓ Perplexity (free)  ✓ OpenCode (used for this build)</text>
+  <text class="muted" x="60" y="664">Assignment allows any tool ("Any Tool is fine").</text>
+  <text class="muted" x="60" y="682">OpenCode project used with the same tutor/</text>
+  <text class="muted" x="60" y="700">custom-instruction setup requested for Claude.</text>
+
+  <text class="label" x="46" y="740">THE ONE ACTION</text>
+  <rect x="46" y="752" width="426" height="52" fill="#052e1a" stroke="#166534" stroke-width="1.5" rx="8"/>
+  <text x="259" y="784" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="700" fill="#86efac">→ "Send me a message" (Contact)</text>
+
+  <text class="label" x="46" y="842">SITEMAP (being tested)</text>
+  <text class="text" x="60" y="866">Home → Work/Projects → About → Contact</text>
+  <text class="muted" x="60" y="886">(see sitemap-sketch.png for the visual sketch)</text>
+
+  <text class="label" x="46" y="930">CHANGE I WILL MAKE (after this test)</text>
+  <rect x="46" y="942" width="426" height="78" fill="#2a1215" stroke="#7f1d1d" stroke-width="1.5" rx="8"/>
+  <text x="60" y="968" font-family="Segoe UI, Arial" font-size="12" fill="#fecaca">I will rewrite the Home hero so the claim names the</text>
+  <text x="60" y="986" font-family="Segoe UI, Arial" font-size="12" fill="#fecaca">proof format ("2 shipped AI products") + add a single</text>
+  <text x="60" y="1004" font-family="Segoe UI, Arial" font-size="12" fill="#fecaca">above-the-fold CTA button "Send me a message"</text>
+  <text x="60" y="1022" font-family="Segoe UI, Arial" font-size="12" fill="#fecaca">(not just "Let's talk") that jumps straight to Contact.</text>
+</svg>

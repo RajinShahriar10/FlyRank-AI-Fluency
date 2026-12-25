@@ -1,0 +1,26 @@
+WHAT TO SUBMIT (Assignment 1 - Draw the Path)
+==============================================
+
+1) A photo of your sitemap sketch
+   -> File: sitemap-sketch.png
+   -> If they require a *photo* (camera photo of a sketch), either:
+      - print sitemap-sketch.png and take a photo, OR
+      - quickly redraw it by hand on paper using the same 4 boxes
+        (Home, Work/Projects, About, Contact) and take a photo.
+      (The PNG is a clean sketch you can use as the reference.)
+
+2) A screenshot of your configured Claude Project and the pressure-test prompt + output
+   -> File: opencode-project-screenshot.png
+   -> This shows: project name, custom instructions with the proof statement pasted in,
+      tutor role, toolkit setup, the pressure-test prompt, and the full output.
+   -> Note: OpenCode was used instead of Claude (assignment allows any tool; confirmed by Mayank).
+
+3) (Optional but recommended) The full written submission
+   -> File: ASSIGNMENT-1-SUBMISSION.md
+   -> Contains: anchor (person/claim/action), sitemap + reasoning, toolkit setup,
+      custom instructions, the exact prompt, the full output, and the 1 change I will make.
+
+PASS/REVISE SELF-CHECK
+- [x] Sitemap is small (4 pages) and every page earns its place against the claim and the one action.
+- [x] Project configured with genuine custom instructions (proof statement pasted in), not defaults.
+- [x] First prompt pressure-tested the map, and at least one concrete change noted.

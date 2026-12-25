@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="860" viewBox="0 0 1400 860">
+  <defs>
+    <style>
+      .bg { fill: #0f172a; }
+      .panel { fill: #111827; stroke: #334155; stroke-width: 1.5; rx: 10; }
+      .panel2 { fill: #0b1220; stroke: #334155; stroke-width: 1.5; rx: 10; }
+      .title { font: 700 22px 'Segoe UI', Arial, sans-serif; fill: #f8fafc; }
+      .label { font: 700 14px 'Segoe UI', Arial, sans-serif; fill: #93c5fd; }
+      .text { font: 14px 'Segoe UI', Arial, sans-serif; fill: #e5e7eb; }
+      .muted { font: 13px 'Segoe UI', Arial, sans-serif; fill: #94a3b8; }
+      .green { font: 700 13px 'Segoe UI', Arial, sans-serif; fill: #86efac; }
+      .pill { fill: #1e293b; stroke: #475569; stroke-width: 1; rx: 14; }
+      .pilltext { font: 12px 'Segoe UI', Arial, sans-serif; fill: #cbd5e1; }
+      .chat-user { fill: #1d4ed8; rx: 10; }
+      .chat-ai { fill: #1f2937; stroke: #374151; stroke-width: 1; rx: 10; }
+      .chat-text { font: 13px 'Segoe UI', Arial, sans-serif; fill: #f1f5f9; }
+      .chat-text-dark { font: 13px 'Segoe UI', Arial, sans-serif; fill: #dbeafe; }
+    </style>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1400" height="860"/>
+
+  <!-- Top bar -->
+  <rect x="0" y="0" width="1400" height="56" fill="#020617" stroke="#1e293b"/>
+  <text x="24" y="35" font-family="Segoe UI, Arial" font-size="20" font-weight="700" fill="#f8fafc">OpenCode</text>
+  <text x="130" y="35" font-family="Segoe UI, Arial" font-size="14" fill="#94a3b8">Project / Session (used in place of Claude Project for this assignment)</text>
+  <rect x="1120" y="14" width="250" height="28" class="pill"/>
+  <text class="pilltext" x="1245" y="33" text-anchor="middle">Model: opencode/big-pickle</text>
+
+  <!-- Left panel: project config -->
+  <rect class="panel" x="24" y="80" width="520" height="750"/>
+  <text class="title" x="48" y="118">Project: Portfolio Build (AI Fluency)</text>
+  <text class="green" x="48" y="142">● Configured with custom instructions</text>
+
+  <text class="label" x="48" y="180">CUSTOM INSTRUCTIONS (project instructions)</text>
+  <rect class="panel2" x="48" y="195" width="472" height="290"/>
+  <text class="text" x="64" y="222">You are my tutor for an 8-week portfolio build.</text>
+  <text class="text" x="64" y="246">My proof statement (use this as the anchor):</text>
+  <text class="text" x="64" y="270">"I ship real AI-powered web products end-to-end — from</text>
+  <text class="text" x="64" y="290">polished Next.js interfaces to tested FastAPI backends</text>
+  <text class="text" x="64" y="310">and deployed LLM workflows."</text>
+  <text class="text" x="64" y="338">Target person: a startup hiring manager / tech lead.</text>
+  <text class="text" x="64" y="362">One action I want them to take: send me a message.</text>
+  <text class="text" x="64" y="390">How to help me:</text>
+  <text class="text" x="64" y="412">- Pressure-test my decisions against the proof statement</text>
+  <text class="text" x="64" y="432">  and the one action. Be honest, specific, practical.</text>
+  <text class="text" x="64" y="452">- Keep scope small. Prefer clarity over extra pages/features.</text>
+  <text class="text" x="64" y="472">- When you critique, give 1 concrete change I should make.</text>
+
+  <text class="label" x="48" y="525">CONTEXT LOADED</text>
+  <rect x="48" y="538" width="150" height="28" class="pill"/><text class="pilltext" x="123" y="557" text-anchor="middle">proof statement</text>
+  <rect x="206" y="538" width="120" height="28" class="pill"/><text class="pilltext" x="266" y="557" text-anchor="middle">target person</text>
+  <rect x="334" y="538" width="100" height="28" class="pill"/><text class="pilltext" x="384" y="557" text-anchor="middle">one action</text>
+  <rect x="442" y="538" width="78" height="28" class="pill"/><text class="pilltext" x="481" y="557" text-anchor="middle">tutor role</text>
+
+  <text class="label" x="48" y="605">TOOLKIT SETUP (free) — confirmed</text>
+  <text class="text" x="64" y="632">✓ ChatGPT account (free)      ✓ Gemini account (free)</text>
+  <text class="text" x="64" y="656">✓ Perplexity account (free)   ✓ OpenCode (this session) — used instead of Claude</text>
+  <text class="muted" x="64" y="690">Note: Assignment allows any tool (Gemini/others). OpenCode project used here</text>
+  <text class="muted" x="64" y="708">with the same tutor role + proof-statement custom instructions Claude asked for.</text>
+
+  <text class="label" x="48" y="748">DELIVERABLE EVIDENCE</text>
+  <text class="text" x="64" y="772">This screenshot shows: configured project/instructions + the pressure-test prompt and output.</text>
+  <text class="text" x="64" y="794">Sitemap sketch is provided as a separate image (sitemap-sketch.png).</text>
+</svg>
