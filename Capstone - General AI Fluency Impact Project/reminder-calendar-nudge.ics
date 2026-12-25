@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Rajin Shahriar//FlyRank AI Fluency Portfolio//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:be09-case-study-nudge-20270101@rajinshahriar10.github.io
+DTSTAMP:20261225T074800Z
+DTSTART;TZID=Asia/Dhaka:20270101T090000
+DTEND;TZID=Asia/Dhaka:20270101T093000
+SUMMARY:Add BE-09 AI Decision Flow case study to portfolio
+DESCRIPTION:Next portfolio case study: BE-09 AI Decision Flow (React Flow canvas + Inngest background steps + local Ollama YES/NO decisions + live trace/history).\n\nSteps:\n1. Open PROJECT-CONTEXT.md and the Portfolio Build (AI Fluency) project.\n2. Read real facts from D:\WDD-2204\FlyRank Internship\FlyRank Internship Backend\FlyRank Internship Backend W6 BE-09\README.md.\n3. Run the final reusable prompt from Assignment 4 - The Prompt Ladder\ASSIGNMENT-4-SUBMISSION.md with [CONTEXT] filled in.\n4. Use the 3 beats: The problem / What I did (and what I decided) / What came of it.\n5. Voice: Direct, warm, plain, specific. No buzzwords. Read out loud; cut what you can't stand behind.\n6. Add to Work/Cases, link from Work index, end with "Send me a message".\n7. git add -A && git commit -m "Add case study: BE-09 AI Decision Flow" && git push.
+LOCATION:Portfolio repo - https://github.com/RajinShahriar10/FlyRank-AI-Fluency
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Time to add the BE-09 AI Decision Flow case study to your portfolio.
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+REMINDER EVIDENCE — Capstone: General AI Fluency · Impact Project
+Student: Rajin Shahriar
+Captured: 2026-12-25T07:48:39.420Z (automation.list(), verbatim active record)
+
+A) Active recurring automation in OpenCode Automations
+-------------------------------------------------------
+id: aut_2ac2bca64001DGp9SbaskWA9h1
+name: Add BE-09 AI Decision Flow case study to portfolio
+sessionID: ses_d541af5e7ffeBF1zHhOPJBunV8
+trigger: {"type":"cron","cron":"0 9 1 * *","tz":"Asia/Dhaka"}
+tz: Asia/Dhaka
+status: active
+nextDueAt: 2027-01-01T09:00:00.000+06:00
+runCount: 0
+action.type: prompt
+action.to: {"session":"ses_d541af5e7ffeBF1zHhOPJBunV8"}
+action.prompt: "Portfolio maintenance nudge for Rajin Shahriar: add the next case study — BE-09 AI Decision Flow (React Flow canvas, Inngest background steps, local Ollama YES/NO decisions, live trace/history). Follow the exact 3-beat format in 'Assignment 3 - Frame It as Cases/ASSIGNMENT-3-SUBMISSION.md' (The problem / What I did (and what I decided) / What came of it), use the voice card ('Direct, warm, plain, specific. No buzzwords.'), the proof statement from 'Assignment 2 - What Are You Proving/ASSIGNMENT-2-SUBMISSION.md', and point to the one action ('Send me a message'). Open the final reusable prompt in 'Assignment 4 - The Prompt Ladder/ASSIGNMENT-4-SUBMISSION.md' and fill in the real BE-09 facts from 'D:\\WDD-2204\\FlyRank Internship\\FlyRank Internship Backend\\FlyRank Internship Backend W6 BE-09\\README.md'. Then add the new case file to the Work/Projects section and commit + push to https://github.com/RajinShahriar10/FlyRank-AI-Fluency."
+
+B) Calendar nudge (.ics)
+------------------------
+File: reminder-calendar-nudge.ics (same folder)
+Event: Add BE-09 AI Decision Flow case study to portfolio
+When: 2027-01-01 09:00-09:30 Asia/Dhaka
+Alarm: 15 minutes before (DISPLAY)
+Action: import the .ics file into Google Calendar or Outlook.
+
+Note for the reviewer: A is a live, active scheduled automation (verifiable via automation.list()); B is a standard importable calendar reminder. Together they cover both the "calendar nudge" and "recurring note" options in the brief.
